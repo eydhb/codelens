@@ -1,0 +1,81 @@
+{
+  "mode": "bm25",
+  "attempts": 12,
+  "completed": 12,
+  "completion_rate": {
+    "numerator": 12,
+    "denominator": 12,
+    "value": 1.0
+  },
+  "top1": {
+    "numerator": 6,
+    "denominator": 12,
+    "value": 0.5
+  },
+  "top3": {
+    "numerator": 9,
+    "denominator": 12,
+    "value": 0.75
+  },
+  "mrr": {
+    "numerator": 7.166665999999999,
+    "denominator": 12,
+    "value": 0.597222
+  },
+  "method_hit1": {
+    "numerator": 4,
+    "denominator": 12,
+    "value": 0.333333
+  },
+  "method_hit3": {
+    "numerator": 4,
+    "denominator": 12,
+    "value": 0.333333
+  },
+  "citation_validity": {
+    "numerator": 2017,
+    "denominator": 2017,
+    "value": 1.0
+  },
+  "actually_read": {
+    "numerator": 2017,
+    "denominator": 2017,
+    "value": 1.0
+  },
+  "fault_line_coverage": {
+    "numerator": 39,
+    "denominator": 187,
+    "value": 0.208556
+  },
+  "unsupported_citations": 0,
+  "elapsed_ms": {
+    "observed": 12,
+    "missing": 0,
+    "mean": 2772,
+    "median": 2633.0,
+    "stdev": 602.368,
+    "sum": 33264
+  },
+  "tool_steps": {
+    "observed": 12,
+    "missing": 0,
+    "mean": 26.333,
+    "median": 26.5,
+    "stdev": 1.434,
+    "sum": 316
+  },
+  "cost_cny": {
+    "observed": 0,
+    "missing": 12,
+    "mean": null,
+    "median": null,
+    "stdev": null,
+    "sum": null
+  },
+  "failure_funnel": {
+    "RANKING_OR_REASONING_MISS": 2,
+    "EVIDENCE_SELECTION_FAILURE": 1,
+    "RETRIEVAL_FAILURE": 2,
+    "SOURCE_READING_FAILURE": 1
+  }
+}

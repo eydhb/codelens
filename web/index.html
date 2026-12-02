@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeLens V6 — 可验证证据代码缺陷定位工作台</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">CodeLens V6</span>
+      <h1>Repository Issue Localization Workbench</h1>
+    </div>
+    <div class="status-pills" id="statusPills">
+      <span class="pill" id="enginePill">Engine: checking...</span>
+      <span class="pill" id="modelPill">Model: checking...</span>
+      <span class="pill pill-accent">SHA-256 Citation Grounded</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="panel">
+        <h2>1. 导入只读代码仓库</h2>
+        <div class="btn-row">
+          <button id="btnImportSample" class="btn btn-secondary" type="button">一键导入内置示例库 (TaskFlow)</button>
+        </div>
+        <div class="field-group">
+          <label for="localRepoPath">或输入本地仓库绝对路径</label>
+          <div class="input-inline">
+            <input id="localRepoPath" type="text" placeholder="例如 /path/to/repo 或 C:\projects\demo" />
+            <button id="btnImportLocal" class="btn" type="button">导入</button>
+          </div>
+        </div>
+        <div id="repoMeta" class="repo-meta hidden"></div>
+        <div id="fileList" class="file-list"></div>
+      </section>
+
+      <section class="panel" id="fileViewerPanel">
+        <h2>源码与 AST 大纲预览</h2>
+        <div id="fileViewer" class="code-viewer-empty">点击左侧文件或右侧候选卡片查看源码及 AST 符号区间</div>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <div class="panel">
+        <div class="section-header">
+          <h2>2. 输入 Issue / 异常堆栈描述</h2>
+          <div class="preset-row">
+            <button class="chip" type="button" data-preset="winerror">示例 1: Windows 文件句柄泄漏</button>
+            <button class="chip" type="button" data-preset="timeout">示例 2: RunnerConfig 超时配置失效</button>
+          </div>
+        </div>
+        <textarea id="issueInput" rows="7" placeholder="粘贴 GitHub Issue 标题、报错复现描述或异常 Traceback..."></textarea>
+
+        <div class="controls-bar">
+          <div class="mode-group">
+            <label for="modeSelect">运行引擎：</label>
+            <select id="modeSelect">
+              <option value="bm25">V6 确定性引擎 (BM25 + AST 大纲对齐，零 API 成本)</option>
+              <option value="model">V6 多步推理 Agent (5 工具 + Context 折叠 + 有界自愈)</option>
+              <option value="legacy">V5.2 Legacy 规则基线 (用于消融对比)</option>
+            </select>
+          </div>
+          <button id="btnAnalyze" class="btn btn-primary" type="button">开始流式定位 (SSE)</button>
+        </div>
+        <div id="errorBanner" class="error-banner hidden"></div>
+      </div>
+
+      <div class="panel" id="tracePanel">
+        <div class="section-header">
+          <h2>3. 实时状态机轨迹 (StateGraph Live Stream)</h2>
+          <span id="traceSummary" class="muted">等待运行</span>
+        </div>
+        <div id="traceTimeline" class="trace-timeline"></div>
+      </div>
+
+      <div class="panel" id="resultPanel">
+        <div class="section-header">
+          <h2>4. 经源码 SHA-256 验证的候选根因位置</h2>
+          <span id="groundingBadge" class="pill hidden"></span>
+        </div>
+        <div id="summaryBox" class="summary-box hidden"></div>
+        <div id="candidatesContainer" class="candidates-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

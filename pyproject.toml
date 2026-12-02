@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codelens-agent"
+version = "6.0.0"
+description = "Evidence-grounded repository issue localization agent with AST symbol navigation, context folding, and isolated benchmark evaluation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "CodeLens Contributors" }]
+keywords = ["agent", "langgraph", "issue-localization", "ast", "benchmark", "swe-bench"]
+dependencies = []
+
+[project.optional-dependencies]
+langgraph = ["langgraph>=0.2.0"]
+dev = ["pytest>=8.0", "ruff>=0.6.0"]
+
+[project.scripts]
+codelens = "codelens.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["codelens*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

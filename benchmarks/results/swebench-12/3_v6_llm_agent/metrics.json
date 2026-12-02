@@ -1,0 +1,88 @@
+{
+  "mode": "model",
+  "attempts": 12,
+  "completed": 12,
+  "completion_rate": {
+    "numerator": 12,
+    "denominator": 12,
+    "value": 1.0
+  },
+  "top1": {
+    "numerator": 10,
+    "denominator": 12,
+    "value": 0.833333
+  },
+  "top3": {
+    "numerator": 12,
+    "denominator": 12,
+    "value": 1.0
+  },
+  "mrr": {
+    "numerator": 11.0,
+    "denominator": 12,
+    "value": 0.916667
+  },
+  "method_hit1": {
+    "numerator": 10,
+    "denominator": 12,
+    "value": 0.833333
+  },
+  "method_hit3": {
+    "numerator": 12,
+    "denominator": 12,
+    "value": 1.0
+  },
+  "citation_validity": {
+    "numerator": 1798,
+    "denominator": 1798,
+    "value": 1.0
+  },
+  "actually_read": {
+    "numerator": 1798,
+    "denominator": 1798,
+    "value": 1.0
+  },
+  "fault_line_coverage": {
+    "numerator": 139,
+    "denominator": 187,
+    "value": 0.743316
+  },
+  "unsupported_citations": 0,
+  "elapsed_ms": {
+    "observed": 12,
+    "missing": 0,
+    "mean": 115048.083,
+    "median": 117250.0,
+    "stdev": 24950.785,
+    "sum": 1380577
+  },
+  "tool_steps": {
+    "observed": 12,
+    "missing": 0,
+    "mean": 24.667,
+    "median": 28.0,
+    "stdev": 5.359,
+    "sum": 296
+  },
+  "cost_cny": {
+    "observed": 12,
+    "missing": 0,
+    "mean": 0.307,
+    "median": 0.316,
+    "stdev": 0.123,
+    "sum": 3.682794
+  },
+  "failure_funnel": {
+    "RETRIEVAL_FAILURE": 1,
+    "RANKING_OR_REASONING_MISS": 1
+  },
+  "llm_telemetry": {
+    "total_model_requests": 185,
+    "total_prompt_tokens": 2731024,
+    "total_completion_tokens": 66952,
+    "total_cache_hit_tokens": 1181056,
+    "overall_cache_hit_rate": 0.4325,
+    "total_repairs_triggered": 0,
+    "total_estimated_peak_cny": 3.6828
+  }
+}

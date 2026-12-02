@@ -1,0 +1,344 @@
+{
+  "mode": "evaluator_only",
+  "cases": [
+    {
+      "id": "click-3802",
+      "repo": "pallets/click",
+      "fault_files": [
+        "src/click/core.py"
+      ],
+      "methods": [
+        {
+          "path": "src/click/core.py",
+          "name": "Command.main",
+          "start_line": 1484,
+          "end_line": 1595
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "src/click/core.py",
+          "start_line": 1591,
+          "end_line": 1595
+        }
+      ],
+      "fix_commit": "00f257bb8e714064bea16425007543bbc0800445",
+      "rationale": "Issue reports late KeyboardInterrupt; original abort handler prints/exits outside interrupt guard. Fix moves reporting/exit into protected teardown; added interrupt regression tests support location. Range is a defensible focal subset, not exhaustive fault lines."
+    },
+    {
+      "id": "click-936",
+      "repo": "pallets/click",
+      "fault_files": [
+        "click/core.py"
+      ],
+      "methods": [
+        {
+          "path": "click/core.py",
+          "name": "Command.__init__",
+          "start_line": 756,
+          "end_line": 775
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "click/core.py",
+          "start_line": 771,
+          "end_line": 772
+        }
+      ],
+      "fix_commit": "b4d2d3202d5b81746bc93cb7a2044c5773a21afc",
+      "rationale": "Original constructor unconditionally uses default short-help width. Fix passes configured width, with tests/test_commands.py width command regression. Behavior defect, not a crash."
+    },
+    {
+      "id": "click-1905",
+      "repo": "pallets/click",
+      "fault_files": [
+        "src/click/_termui_impl.py"
+      ],
+      "methods": [
+        {
+          "path": "src/click/_termui_impl.py",
+          "name": "_tempfilepager",
+          "start_line": 423,
+          "end_line": 440
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "src/click/_termui_impl.py",
+          "start_line": 429,
+          "end_line": 429
+        },
+        {
+          "path": "src/click/_termui_impl.py",
+          "start_line": 438,
+          "end_line": 440
+        }
+      ],
+      "fix_commit": "737cf793f5e5625c36e3627250beee34ee285f9d",
+      "rationale": "mkstemp returns an open descriptor that original code discards; Windows unlink fails on the open file. Fix retains fd and closes before unlink. PR checklist does not establish a regression test; missing test evidence disclosed."
+    },
+    {
+      "id": "pallets__flask-4045",
+      "repo": "pallets/flask",
+      "fault_files": [
+        "src/flask/blueprints.py"
+      ],
+      "methods": [
+        {
+          "path": "src/flask/blueprints.py",
+          "name": "Blueprint.__init__",
+          "start_line": 171,
+          "end_line": 201
+        },
+        {
+          "path": "src/flask/blueprints.py",
+          "name": "Blueprint.add_url_rule",
+          "start_line": 353,
+          "end_line": 369
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "src/flask/blueprints.py",
+          "start_line": 188,
+          "end_line": 193
+        },
+        {
+          "path": "src/flask/blueprints.py",
+          "start_line": 360,
+          "end_line": 371
+        }
+      ],
+      "fix_commit": "2.0",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for pallets__flask-4045."
+    },
+    {
+      "id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "fault_files": [
+        "src/flask/config.py"
+      ],
+      "methods": [
+        {
+          "path": "src/flask/config.py",
+          "name": "Config.from_file",
+          "start_line": 232,
+          "end_line": 273
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "src/flask/config.py",
+          "start_line": 234,
+          "end_line": 239
+        },
+        {
+          "path": "src/flask/config.py",
+          "start_line": 244,
+          "end_line": 251
+        },
+        {
+          "path": "src/flask/config.py",
+          "start_line": 254,
+          "end_line": 267
+        }
+      ],
+      "fix_commit": "2.3",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for pallets__flask-4992."
+    },
+    {
+      "id": "pallets__flask-5063",
+      "repo": "pallets/flask",
+      "fault_files": [
+        "src/flask/cli.py"
+      ],
+      "methods": [
+        {
+          "path": "src/flask/cli.py",
+          "name": "routes_command",
+          "start_line": 988,
+          "end_line": 1034
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "src/flask/cli.py",
+          "start_line": 9,
+          "end_line": 15
+        },
+        {
+          "path": "src/flask/cli.py",
+          "start_line": 989,
+          "end_line": 1037
+        }
+      ],
+      "fix_commit": "2.3",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for pallets__flask-5063."
+    },
+    {
+      "id": "psf__requests-1963",
+      "repo": "psf/requests",
+      "fault_files": [
+        "requests/sessions.py"
+      ],
+      "methods": [
+        {
+          "path": "requests/sessions.py",
+          "name": "SessionRedirectMixin.resolve_redirects",
+          "start_line": 84,
+          "end_line": 184
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "requests/sessions.py",
+          "start_line": 168,
+          "end_line": 175
+        }
+      ],
+      "fix_commit": "2.3",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for psf__requests-1963."
+    },
+    {
+      "id": "psf__requests-2148",
+      "repo": "psf/requests",
+      "fault_files": [
+        "requests/models.py"
+      ],
+      "methods": [
+        {
+          "path": "requests/models.py",
+          "name": "Response.iter_content.generate",
+          "start_line": 633,
+          "end_line": 651
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "requests/models.py",
+          "start_line": 9,
+          "end_line": 14
+        },
+        {
+          "path": "requests/models.py",
+          "start_line": 22,
+          "end_line": 28
+        },
+        {
+          "path": "requests/models.py",
+          "start_line": 640,
+          "end_line": 645
+        }
+      ],
+      "fix_commit": "2.3",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for psf__requests-2148."
+    },
+    {
+      "id": "psf__requests-2317",
+      "repo": "psf/requests",
+      "fault_files": [
+        "requests/sessions.py"
+      ],
+      "methods": [
+        {
+          "path": "requests/sessions.py",
+          "name": "Session.request",
+          "start_line": 378,
+          "end_line": 459
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "requests/sessions.py",
+          "start_line": 13,
+          "end_line": 19
+        },
+        {
+          "path": "requests/sessions.py",
+          "start_line": 425,
+          "end_line": 431
+        }
+      ],
+      "fix_commit": "2.4",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for psf__requests-2317."
+    },
+    {
+      "id": "psf__requests-2674",
+      "repo": "psf/requests",
+      "fault_files": [
+        "requests/adapters.py"
+      ],
+      "methods": [
+        {
+          "path": "requests/adapters.py",
+          "name": "HTTPAdapter.send",
+          "start_line": 324,
+          "end_line": 435
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "requests/adapters.py",
+          "start_line": 19,
+          "end_line": 24
+        },
+        {
+          "path": "requests/adapters.py",
+          "start_line": 421,
+          "end_line": 426
+        }
+      ],
+      "fix_commit": "2.7",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for psf__requests-2674."
+    },
+    {
+      "id": "psf__requests-3362",
+      "repo": "psf/requests",
+      "fault_files": [
+        "requests/utils.py"
+      ],
+      "methods": [
+        {
+          "path": "requests/utils.py",
+          "name": "stream_decode_response_unicode",
+          "start_line": 359,
+          "end_line": 374
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "requests/utils.py",
+          "start_line": 358,
+          "end_line": 370
+        }
+      ],
+      "fix_commit": "2.10",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for psf__requests-3362."
+    },
+    {
+      "id": "psf__requests-863",
+      "repo": "psf/requests",
+      "fault_files": [
+        "requests/models.py"
+      ],
+      "methods": [
+        {
+          "path": "requests/models.py",
+          "name": "Request.register_hook",
+          "start_line": 463,
+          "end_line": 466
+        }
+      ],
+      "fault_ranges": [
+        {
+          "path": "requests/models.py",
+          "start_line": 462,
+          "end_line": 469
+        }
+      ],
+      "fix_commit": "0.14",
+      "rationale": "Automatically derived from official SWE-bench Lite gold patch for psf__requests-863."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "codelens-dataset-v6",
+  "dataset_id": "multi-repo-swebench-12",
+  "repositories": [
+    "pallets/click",
+    "pallets/flask",
+    "psf/requests"
+  ],
+  "cases": [
+    {
+      "id": "click-3802",
+      "repo": "pallets/click",
+      "issue_url": "https://github.com/pallets/click/issues/3802",
+      "base_commit": "b47c0529e99129d4785fecc2cb39a8ec8b4aa5f8",
+      "issue_path": "cases/click-3802/issue.txt",
+      "source_path": "inputs/click-3802/source",
+      "issue_sha256": "872da88fbc393484dde1849553ab1fe1f80377649ac7e5cb558aaa4a3e7b7e65"
+    },
+    {
+      "id": "click-936",
+      "repo": "pallets/click",
+      "issue_url": "https://github.com/pallets/click/issues/936",
+      "base_commit": "bd597172d7d6c7bd6d0a89ea89c0fd234452b290",
+      "issue_path": "cases/click-936/issue.txt",
+      "source_path": "inputs/click-936/source",
+      "issue_sha256": "7afd8fd84d3f74c0c5aea301495f619c362b02ea4fd1748fa209874cef5adfcb"
+    },
+    {
+      "id": "click-1905",
+      "repo": "pallets/click",
+      "issue_url": "https://github.com/pallets/click/issues/1905",
+      "base_commit": "09b9d614ac79e2c97f5f486a30231be1e8fe68ad",
+      "issue_path": "cases/click-1905/issue.txt",
+      "source_path": "inputs/click-1905/source",
+      "issue_sha256": "5406e29e6e35cae03eacbe2da07a4859ac85f08be774f416419704695bef4369"
+    },
+    {
+      "id": "pallets__flask-4045",
+      "repo": "pallets/flask",
+      "issue_url": "https://github.com/pallets/flask",
+      "base_commit": "d8c37f43724cd9fb0870f77877b7c4c7e38a19e0",
+      "issue_path": "cases/pallets__flask-4045/issue.txt",
+      "source_path": "inputs/pallets__flask-4045/source",
+      "issue_sha256": "b6a607f7b54e75adf8c54f37405f702014d0c03bebf0de2d7f3ba5d527f84f8d"
+    },
+    {
+      "id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "issue_url": "https://github.com/pallets/flask",
+      "base_commit": "4c288bc97ea371817199908d0d9b12de9dae327e",
+      "issue_path": "cases/pallets__flask-4992/issue.txt",
+      "source_path": "inputs/pallets__flask-4992/source",
+      "issue_sha256": "42a27523f7e058b10e6b5c4e783b8108c043a5ba62465bdcc8574302b577af93"
+    },
+    {
+      "id": "pallets__flask-5063",
+      "repo": "pallets/flask",
+      "issue_url": "https://github.com/pallets/flask",
+      "base_commit": "182ce3dd15dfa3537391c3efaf9c3ff407d134d4",
+      "issue_path": "cases/pallets__flask-5063/issue.txt",
+      "source_path": "inputs/pallets__flask-5063/source",
+      "issue_sha256": "b6a889332e12c21dfae4f4fc35ec4d6a72f691f86803b618112ba362695f81f2"
+    },
+    {
+      "id": "psf__requests-1963",
+      "repo": "psf/requests",
+      "issue_url": "https://github.com/psf/requests",
+      "base_commit": "110048f9837f8441ea536804115e80b69f400277",
+      "issue_path": "cases/psf__requests-1963/issue.txt",
+      "source_path": "inputs/psf__requests-1963/source",
+      "issue_sha256": "a15a3553374bcd01f75a32a24959cbd2d0946db76c7292c9abcadac35faed836"
+    },
+    {
+      "id": "psf__requests-2148",
+      "repo": "psf/requests",
+      "issue_url": "https://github.com/psf/requests",
+      "base_commit": "fe693c492242ae532211e0c173324f09ca8cf227",
+      "issue_path": "cases/psf__requests-2148/issue.txt",
+      "source_path": "inputs/psf__requests-2148/source",
+      "issue_sha256": "27014407af84e720beea7229397a3c9b73a9416c1c2b69c4e5504de730922d5a"
+    },
+    {
+      "id": "psf__requests-2317",
+      "repo": "psf/requests",
+      "issue_url": "https://github.com/psf/requests",
+      "base_commit": "091991be0da19de9108dbe5e3752917fea3d7fdc",
+      "issue_path": "cases/psf__requests-2317/issue.txt",
+      "source_path": "inputs/psf__requests-2317/source",
+      "issue_sha256": "74746fed4999aaf6ee2bad85b5134ceade69731b3b5af1e7d49ecd48bc1bab43"
+    },
+    {
+      "id": "psf__requests-2674",
+      "repo": "psf/requests",
+      "issue_url": "https://github.com/psf/requests",
+      "base_commit": "0be38a0c37c59c4b66ce908731da15b401655113",
+      "issue_path": "cases/psf__requests-2674/issue.txt",
+      "source_path": "inputs/psf__requests-2674/source",
+      "issue_sha256": "d401a64af1b53b28f99a9f83c918b6100430816f7a8746949b8dc164c78a589c"
+    },
+    {
+      "id": "psf__requests-3362",
+      "repo": "psf/requests",
+      "issue_url": "https://github.com/psf/requests",
+      "base_commit": "36453b95b13079296776d11b09cab2567ea3e703",
+      "issue_path": "cases/psf__requests-3362/issue.txt",
+      "source_path": "inputs/psf__requests-3362/source",
+      "issue_sha256": "8f63d7ff7c1cb47211a71682fc255aaa58598671a550a2928f5544d6021a336a"
+    },
+    {
+      "id": "psf__requests-863",
+      "repo": "psf/requests",
+      "issue_url": "https://github.com/psf/requests",
+      "base_commit": "a0df2cbb10419037d11d04352b3175405ab52941",
+      "issue_path": "cases/psf__requests-863/issue.txt",
+      "source_path": "inputs/psf__requests-863/source",
+      "issue_sha256": "fade27525da55ae650e48576c418bdfa55d1c1862d6227a75d9f3478f77249eb"
+    }
+  ]
+}
